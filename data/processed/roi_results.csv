@@ -1,0 +1,5 @@
+Segment,Segment_Name,Holdout_Size,Churn_Rate,Annual_CLV,Cost_Per_Customer,Total_Cost,Expected_Savings,Net_Profit,ROI
+0,At-Risk Traditional,215,36.7%,"EUR 2,407",EUR 500,"EUR 39,500","EUR 57,052","EUR 17,552",44%
+1,High-Value Loyal,574,12.4%,"EUR 3,151",EUR 200,"EUR 14,200","EUR 67,116","EUR 52,916",373%
+2,High-Balance Risk,543,12.7%,"EUR 1,171",EUR 1000,"EUR 69,000","EUR 24,245","EUR -44,755",-65%
+3,Low-Value Starter,668,28.1%,"EUR 3,210",EUR 100,"EUR 18,800","EUR 181,065","EUR 162,265",863%

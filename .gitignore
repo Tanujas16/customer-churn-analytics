@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files (optional - if you want to save space)
+# data/raw/Churn_Modelling.csv
+
+# Power BI temporary files
+*.pbi.log
+
+# IDE files
+.vscode/
+.idea/

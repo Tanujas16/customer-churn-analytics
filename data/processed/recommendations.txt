@@ -1,0 +1,17 @@
+
+BANK CUSTOMER RETENTION STRATEGY
+================================
+
+Overall Churn Rate: 20.4%
+Total Customers: 10,000
+Annual Loss from Churn: Rs.19,754,112 (potential savings)
+
+Segment Performance:
+       Segment_Name Churn_Rate    ROI
+At-Risk Traditional      36.2%  1675%
+   High-Value Loyal      13.0%  5592%
+  High-Balance Risk      11.9%   326%
+  Low-Value Starter      28.7% 11185%
+
+Top Recommendation:
+Target Segment 2 (High-Balance Risk) first - 326% ROI

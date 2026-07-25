@@ -97,8 +97,8 @@ The interactive dashboard ([powerbi/retention_dashboard.pbix](file:///d:/Custome
 ### Execution Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com/TanujaSonawane/Customer_Churn_Project.git
-   cd Customer_Churn_Project
+   git clone https://github.com/Tanujas16/customer-churn-analytics.git
+   cd customer-churn-analytics
    ```
 2. Install required packages:
    ```bash
